@@ -59,7 +59,6 @@ Tire.Temperature:
   type: sensor
   unit: Celsius
   description: Tire temperature in Celsius.
-  deprecation: v6.0 - use RubberTemperature or AirTemperature instead.
 
 Tire.RubberTemperature:
   datatype: float
