@@ -1,0 +1,30 @@
+name: Repository Housekeeping
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "33 3 * * *" # Every day at 3.33 UTC
+
+concurrency:
+      group: ${{ github.ref }}-${{ github.workflow }}
+      cancel-in-progress: true
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale_prs:
+    name: Stale PRs and Issues
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run stale bot
+        uses: actions/stale@v11.0.0
+        with:
+          stale-pr-message: "This PR is stale due to 30 days of inactivity. It will be automatically closed after in total 180 days of inactivity."
+          close-pr-message: "Closed after 180 days of inactivity. Kindly feel free to reopen if you're still working on this."
+          stale-issue-message: "This issue is stale due to 30 days of inactivity. It will be automatically closed after in total 180 days of inactivity."
+          close-issue-message: "Closed after 180 days of inactivity. Kindly feel free to reopen if you're still working on this."
+          operations-per-run: 400
+          days-before-stale: 30
+          days-before-close: 150
