@@ -1,0 +1,655 @@
+A:
+  allowed-datatypes:
+  - numeric
+  definition: Electric current measured in amperes
+  quantity: electric-current
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/ElectricCurrent
+    unit: http://qudt.org/vocab/unit/A
+  unit: ampere
+Ah:
+  allowed-datatypes:
+  - numeric
+  definition: Electric charge measured in ampere hours
+  quantity: electric-charge
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/ElectricCharge
+    unit: http://qudt.org/vocab/unit/A_HR
+  unit: ampere hours
+Celsius:
+  allowed-datatypes:
+  - numeric
+  definition: Temperature measured in degree Celsius
+  quantity: temperature
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Temperature
+    unit: http://qudt.org/vocab/unit/DEG_C
+  unit: degree Celsius
+Fahrenheit:
+  allowed-datatypes:
+  - numeric
+  definition: Temperature measured in degree Fahrenheit
+  quantity: temperature
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Temperature
+    unit: http://qudt.org/vocab/unit/DEG_F
+  unit: degree Fahrenheit
+Hz:
+  allowed-datatypes:
+  - numeric
+  definition: Frequency measured in hertz
+  quantity: frequency
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Frequency
+    unit: http://qudt.org/vocab/unit/HZ
+  unit: Hertz
+N:
+  allowed-datatypes:
+  - numeric
+  definition: Force measured in newton
+  quantity: force
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Force
+    unit: http://qudt.org/vocab/unit/N
+  unit: newton
+Nm:
+  allowed-datatypes:
+  - numeric
+  definition: Torque measured in newton meters
+  quantity: torque
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Torque
+    unit: http://qudt.org/vocab/unit/N-M
+  unit: newton meter
+Ohm:
+  allowed-datatypes:
+  - numeric
+  definition: Electrical resistance measured in ohms
+  quantity: resistance
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Resistance
+    unit: http://qudt.org/vocab/unit/OHM
+  unit: Ohm
+PS:
+  allowed-datatypes:
+  - numeric
+  definition: Power measured in horsepower
+  quantity: power
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Power
+    unit: http://qudt.org/vocab/unit/HP
+  unit: horsepower
+Pa:
+  allowed-datatypes:
+  - numeric
+  definition: Pressure measured in pascal
+  quantity: pressure
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/VaporPressure
+    unit: http://qudt.org/vocab/unit/PA
+  unit: pascal
+V:
+  allowed-datatypes:
+  - numeric
+  definition: Electric potential measured in volts
+  quantity: voltage
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Voltage
+    unit: http://qudt.org/vocab/unit/V
+  unit: volt
+W:
+  allowed-datatypes:
+  - numeric
+  definition: Power measured in watts
+  quantity: power
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Power
+    unit: http://qudt.org/vocab/unit/W
+  unit: watt
+Wh:
+  allowed-datatypes:
+  - numeric
+  definition: Energy consumption measured in watt hours
+  quantity: work
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Energy
+    unit: http://qudt.org/vocab/unit/W-HR
+  unit: watt hours
+Wh/km:
+  allowed-datatypes:
+  - numeric
+  definition: Energy consumption per distance measured in watt hours per kilometer
+  quantity: energy-consumption-per-distance
+  unit: watt hour per km
+bpm:
+  allowed-datatypes:
+  - numeric
+  definition: Number of human heart beats per minute
+  quantity: frequency
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/HeartRate
+    unit: http://qudt.org/vocab/unit/BEAT-PER-MIN
+  unit: beats per minute
+cm:
+  allowed-datatypes:
+  - numeric
+  definition: Length measured in centimeters
+  quantity: length
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Length
+    unit: http://qudt.org/vocab/unit/CentiM
+  unit: centimeter
+cm/s^2:
+  allowed-datatypes:
+  - numeric
+  definition: Acceleration measured in centimeters per second squared
+  quantity: acceleration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Acceleration
+    unit: http://qudt.org/vocab/unit/CentiM-PER-SEC2
+  unit: centimeters per second squared
+cm^3:
+  allowed-datatypes:
+  - numeric
+  definition: Volume measured in cubic centimeters
+  quantity: volume
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Volume
+    unit: http://qudt.org/vocab/unit/CentiM3
+  unit: cubic centimeters
+cpm:
+  allowed-datatypes:
+  - numeric
+  definition: Number of cycles per minute
+  quantity: frequency
+  unit: cycles per minute
+dB:
+  allowed-datatypes:
+  - numeric
+  definition: Ratio of two values of a physical quantity, usually power or intensity,
+    on a logarithmic scale.
+  quantity: relation
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/SoundPowerLevel
+    unit: http://qudt.org/vocab/unit/DeciB
+  unit: decibel
+dBm:
+  allowed-datatypes:
+  - numeric
+  definition: Power level expressed in decibels with reference to one milliwatt
+  quantity: relation
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Unknown
+    unit: http://qudt.org/vocab/unit/DeciB-MilliW
+  unit: decibel milliwatt
+day:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in days
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/DAY
+  unit: days
+degrees:
+  allowed-datatypes:
+  - numeric
+  definition: Angle measured in degrees
+  quantity: angle
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Angle
+    unit: http://qudt.org/vocab/unit/Degree
+  unit: degree
+degrees/s:
+  allowed-datatypes:
+  - numeric
+  definition: Angular speed measured in degrees per second
+  quantity: angular-speed
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/AngularVelocity
+    unit: http://qudt.org/vocab/unit/DEG-PER-SEC
+  unit: degree per second
+g:
+  allowed-datatypes:
+  - numeric
+  definition: Mass measured in grams
+  quantity: mass
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Mass
+    unit: http://qudt.org/vocab/unit/GM
+  unit: gram
+g/km:
+  allowed-datatypes:
+  - numeric
+  definition: Mass per distance measured in grams per kilometers
+  quantity: mass-per-distance
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/MassPerLength
+    unit: http://qudt.org/vocab/unit/GM-PER-KiloM
+  unit: grams per kilometer
+g/s:
+  allowed-datatypes:
+  - numeric
+  definition: Mass per time measured in grams per second
+  quantity: mass-per-time
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/MassFlowRate
+    unit: http://qudt.org/vocab/unit/GM-PER-SEC
+  unit: grams per second
+h:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in hours
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/HR
+  unit: hour
+hPa:
+  allowed-datatypes:
+  - numeric
+  definition: Pressure measured in hectopascal
+  quantity: pressure
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/AtmosphericPressure
+    unit: http://qudt.org/vocab/unit/HectoPA
+  unit: hectopascal
+inch:
+  allowed-datatypes:
+  - numeric
+  definition: Distance measured in inches
+  quantity: length
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Length
+    unit: http://qudt.org/vocab/unit/IN
+  unit: inch
+iso8601:
+  allowed-datatypes:
+  - string
+  definition: Date and Time expressed as a string according to ISO 8601
+  quantity: datetime
+  unit: ISO 8601
+kN:
+  allowed-datatypes:
+  - numeric
+  definition: Force measured in kilo newton
+  quantity: force
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Force
+    unit: http://qudt.org/vocab/unit/KiloN
+  unit: kilo newton
+kPa:
+  allowed-datatypes:
+  - numeric
+  definition: Pressure measured in kilopascal
+  quantity: pressure
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/VaporPressure
+    unit: http://qudt.org/vocab/unit/KiloPA
+  unit: kilopascal
+kW:
+  allowed-datatypes:
+  - numeric
+  definition: Power measured in kilowatts
+  quantity: power
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Power
+    unit: http://qudt.org/vocab/unit/KiloW
+  unit: kilowatt
+kWh:
+  allowed-datatypes:
+  - numeric
+  definition: Energy consumption measured in kilowatt hours
+  quantity: work
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Energy
+    unit: http://qudt.org/vocab/unit/KiloW-HR
+  unit: kilowatt hours
+kWh/100km:
+  allowed-datatypes:
+  - numeric
+  definition: Energy consumption per distance measured in kilowatt hours per 100 kilometers
+  quantity: energy-consumption-per-distance
+  unit: kilowatt hours per 100 kilometers
+kg:
+  allowed-datatypes:
+  - numeric
+  definition: Mass measured in kilograms
+  quantity: mass
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Mass
+    unit: http://qudt.org/vocab/unit/KiloGM
+  unit: kilogram
+kg/s:
+  allowed-datatypes:
+  - numeric
+  definition: Mass per time measured in kilograms per second
+  quantity: mass-per-time
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/MassFlowRate
+    unit: https://qudt.org/vocab/unit/KiloGM-PER-SEC
+  unit: kilograms per second
+km:
+  allowed-datatypes:
+  - numeric
+  definition: Length measured in kilometers
+  quantity: length
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Length
+    unit: http://qudt.org/vocab/unit/KiloM
+  unit: kilometer
+km/h:
+  allowed-datatypes:
+  - numeric
+  definition: Velocity measured in kilometers per hours
+  quantity: velocity
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Velocity
+    unit: http://qudt.org/vocab/unit/KiloM-PER-HR
+  unit: kilometer per hour
+km/l:
+  allowed-datatypes:
+  - numeric
+  definition: Distance per volume measured in kilometers per liter
+  quantity: distance-per-volume
+  unit: kilometers per liter
+l:
+  allowed-datatypes:
+  - numeric
+  definition: Volume measured in liters
+  quantity: volume
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Volume
+    unit: http://qudt.org/vocab/unit/L
+  unit: liter
+l/100km:
+  allowed-datatypes:
+  - numeric
+  definition: Volume per distance measured in liters per 100 kilometers
+  quantity: volume-per-distance
+  unit: liter per 100 kilometers
+l/h:
+  allowed-datatypes:
+  - numeric
+  definition: Flow measured in liters per hour
+  quantity: volume-flow-rate
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/VolumeFlowRate
+    unit: http://qudt.org/vocab/unit/L-PER-HR
+  unit: liter per hour
+lbs:
+  allowed-datatypes:
+  - numeric
+  definition: Mass measured in pounds
+  quantity: mass
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Mass
+    unit: http://qudt.org/vocab/unit/LB
+  unit: pound
+lx:
+  allowed-datatypes:
+  - numeric
+  definition: Light intensity in Lux
+  quantity: illuminance
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/LuminousFluxPerArea
+    unit: http://qudt.org/vocab/unit/LUX
+  unit: lux
+m:
+  allowed-datatypes:
+  - numeric
+  definition: Length measured in meters
+  quantity: length
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Length
+    unit: http://qudt.org/vocab/unit/M
+  unit: meter
+m/s:
+  allowed-datatypes:
+  - numeric
+  definition: Speed measured in meters per second
+  quantity: velocity
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Velocity
+    unit: http://qudt.org/vocab/unit/M-PER-SEC
+  unit: meters per second
+m/s^2:
+  allowed-datatypes:
+  - numeric
+  definition: Acceleration measured in meters per second squared
+  quantity: acceleration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Acceleration
+    unit: http://qudt.org/vocab/unit/M-PER-SEC2
+  unit: meters per second squared
+mbar:
+  allowed-datatypes:
+  - numeric
+  definition: Pressure measured in millibars
+  quantity: pressure
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/VaporPressure
+    unit: http://qudt.org/vocab/unit/MilliBAR
+  unit: millibar
+min:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in minutes
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/MIN
+  unit: minute
+ml:
+  allowed-datatypes:
+  - numeric
+  definition: Volume measured in milliliters
+  quantity: volume
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Volume
+    unit: http://qudt.org/vocab/unit/MilliL
+  unit: milliliter
+ml/100km:
+  allowed-datatypes:
+  - numeric
+  definition: Volume per distance measured in milliliters per 100 kilometers
+  quantity: volume-per-distance
+  unit: milliliter per 100 kilometers
+mm:
+  allowed-datatypes:
+  - numeric
+  definition: Length measured in millimeters
+  quantity: length
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Length
+    unit: http://qudt.org/vocab/unit/MilliM
+  unit: millimeter
+mm/h:
+  allowed-datatypes:
+  - numeric
+  definition: Precipitation intensity measured in millimeters per hour
+  quantity: precipitation-rate
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/PrecipitationRate
+    unit: http://qudt.org/vocab/unit/MilliM-PER-HR
+  unit: millimeter per hour
+months:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in months
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/MO
+  unit: months
+mpg:
+  allowed-datatypes:
+  - numeric
+  definition: Alias for mpg-us (Distance per volume measured in miles per US gallon)
+  quantity: distance-per-volume
+  unit: miles per US gallon (deprecated)
+mpg-uk:
+  allowed-datatypes:
+  - numeric
+  definition: Distance per volume measured in miles per Imperial gallon (4.546 liters)
+  quantity: distance-per-volume
+  unit: miles per Imperial gallon
+mpg-us:
+  allowed-datatypes:
+  - numeric
+  definition: Distance per volume measured in miles per US gallon (3.785 liters)
+  quantity: distance-per-volume
+  unit: miles per US gallon
+mpge:
+  allowed-datatypes:
+  - numeric
+  definition: Miles per US gallon gasoline equivalent (33.7 kWh) for electric vehicles
+  quantity: distance-per-volume
+  unit: miles per US gallon equivalent
+ms:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in milliseconds
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/MilliSEC
+  unit: millisecond
+nm/km:
+  allowed-datatypes:
+  - numeric
+  definition: nm/km
+  quantity: relation
+  unit: nano meter per kilometer
+ns:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in nanoseconds
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/NanoSEC
+  unit: nanosecond
+percent:
+  allowed-datatypes:
+  - numeric
+  definition: Relation measured in percent
+  quantity: relation
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/DimensionlessRatio
+    unit: http://qudt.org/vocab/unit/PERCENT
+  unit: percent
+ppb:
+  allowed-datatypes:
+  - numeric
+  definition: Concentration measured in parts per billion
+  quantity: relation
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/DimensionlessRatio
+    unit: http://qudt.org/vocab/unit/PPB
+  unit: parts per billion
+ppm:
+  allowed-datatypes:
+  - numeric
+  definition: Concentration measured in parts per million
+  quantity: relation
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/DimensionlessRatio
+    unit: http://qudt.org/vocab/unit/PPM
+  unit: parts per million
+psi:
+  allowed-datatypes:
+  - numeric
+  definition: Pressure measured in pounds per square inch
+  quantity: pressure
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/VaporPressure
+    unit: http://qudt.org/vocab/unit/PSI
+  unit: pounds per square inch
+rad/s:
+  allowed-datatypes:
+  - numeric
+  definition: Angular speed measured in radians per second
+  quantity: angular-speed
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/AngularVelocity
+    unit: http://qudt.org/vocab/unit/RAD-PER-SEC
+  unit: radians per second
+ratio:
+  allowed-datatypes:
+  - numeric
+  definition: Relation measured as ratio
+  quantity: relation
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/DimensionlessRatio
+    unit: http://qudt.org/vocab/unit/ONE-PER-ONE
+  unit: ratio
+rpm:
+  allowed-datatypes:
+  - numeric
+  definition: Rotational speed measured in revolutions per minute
+  quantity: rotational-speed
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/RotationalVelocity
+    unit: http://qudt.org/vocab/unit/REV-PER-MIN
+  unit: revolutions per minute
+s:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in seconds
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/SEC
+  unit: second
+stars:
+  allowed-datatypes:
+  - numeric
+  definition: Rating measured in stars
+  quantity: rating
+  unit: stars
+ug/m^3:
+  allowed-datatypes:
+  - numeric
+  definition: Mass concentration measured in micrograms per cubic meter
+  quantity: mass-per-volume
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/MassDensity
+    unit: http://qudt.org/vocab/unit/MicroGM-PER-M3
+  unit: microgram per cubic meter
+unix-time:
+  allowed-datatypes:
+  - uint32
+  - uint64
+  - int64
+  definition: Number of non-leap seconds which have passed since 00:00:00 UTC on Thursday,
+    1 January 1970
+  quantity: datetime
+  unit: UNIX Timestamp
+us:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in microseconds
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: https://qudt.org/vocab/unit/MicroSEC
+  unit: microsecond
+weeks:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in weeks
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/WK
+  unit: weeks
+years:
+  allowed-datatypes:
+  - numeric
+  definition: Duration measured in years
+  quantity: duration
+  qudt:
+    quantity-kind: https://qudt.org/vocab/quantitykind/Time
+    unit: http://qudt.org/vocab/unit/YR
+  unit: years

@@ -3,6 +3,7 @@
 #
 
 .PHONY: clean all avro mandatory_targets json yaml csv ddsidl tests binary protobuf ttl s2dm s2dm-modular ocf c overlays id jsonschema
+.PHONY: ledger ledger-update
 
 all: clean mandatory_targets optional_targets
 
@@ -65,6 +66,12 @@ json-noexpand:
 jsonschema:
 	vspec export jsonschema ${COMMON_ARGS} ${COMMON_VSPEC_ARG} -o vss.jsonschema
 
+ledger:
+	python scripts/vss_ledger.py archive
+
+ledger-update:
+	python scripts/vss_ledger.py update
+
 plantuml:
 	vspec export plantuml ${COMMON_ARGS} ${COMMON_VSPEC_ARG} -o vss.puml
 
@@ -100,6 +107,7 @@ overlays:
 clean:
 	rm -f vss.*
 	rm -f vss_with_datatypes.json
+	rm -f vss_ledger.tar.gz
 	rm -rf apigear
 	rm -rf compose
 	rm -rf samm

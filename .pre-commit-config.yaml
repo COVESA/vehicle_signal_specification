@@ -10,6 +10,7 @@ repos:
         types: [file]
         files: \.(yaml|yml|vspec)$
       - id: check-added-large-files
+        exclude: ^ledger/tables/revision_aspects\.csv$
 
   - repo: local
     hooks:

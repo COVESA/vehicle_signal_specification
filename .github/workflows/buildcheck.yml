@@ -12,6 +12,27 @@ env:
   PYTHON_VERSION: "3.14"
 
 jobs:
+  ledgercheck:
+    name: Ledger Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install pinned ledger tooling
+        run: python -m pip --no-input install -r scripts/ledger-requirements.txt
+      - name: Test ledger generation
+        run: python -m unittest discover -s scripts -p "test_vss_ledger.py"
+      - name: Validate and package the populated ledger
+        run: make ledger
+      - name: Upload ledger release artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: vss-ledger
+          path: vss_ledger.tar.gz
+          if-no-files-found: error
+
   buildtest:
     name: Build Test
     runs-on: ubuntu-latest

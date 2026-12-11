@@ -1,0 +1,2 @@
+ddmodl==0.8.1
+vss-tools @ git+https://github.com/COVESA/vss-tools@f170a6c325835ef17d5dc46638faf1b640d301ae
