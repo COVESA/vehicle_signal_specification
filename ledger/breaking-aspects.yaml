@@ -1,0 +1,41 @@
+entity:
+  name.modified: true
+  properties.added: false
+  properties.removed: true
+  instances.added: false
+  instances.removed: true
+  type: true
+  description: false
+  comment: false
+
+property:
+  name.modified: true
+  type: true
+  output_type: true
+  is_list: true
+  is_required: true
+  unit: true
+  allowed: true
+  enum: true
+  min: true
+  max: true
+  pattern: true
+  default: true
+  description: false
+  comment: false
+  deprecation: false
+
+enumeration_set:
+  name.modified: true
+  values.added: false
+  values.removed: true
+  definition: true
+  remark: false
+  comment: false
+
+enum_value:
+  name.modified: true
+  symbol: true
+  definition: true
+  allowed-datatypes: true
+  qudt: true

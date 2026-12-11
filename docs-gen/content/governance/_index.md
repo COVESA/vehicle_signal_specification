@@ -82,4 +82,10 @@ A history of past changes and planned changes that affects backward compatibilit
 
 ## Release Process
 
+The [identity ledger](https://github.com/COVESA/vehicle_signal_specification/blob/master/ledger/README.md)
+records reviewed concept, revision, contract, and binding identities in a
+COVESA-controlled namespace. Its compatibility decision matrix supplements the
+rules above. Specification changes must include a ledger update; CI validates
+the populated ledger and every new release includes `vss_ledger.tar.gz`.
+
 The release process is further described in the [Github repository](https://github.com/COVESA/vehicle_signal_specification/blob/master/RELEASE_PROCESS.md).

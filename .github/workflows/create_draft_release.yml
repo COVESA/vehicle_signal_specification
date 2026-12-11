@@ -16,8 +16,6 @@ permissions:
 jobs:
   call_vss_build:
     uses: ./.github/workflows/buildcheck.yml
-    with:
-      vss-version: ${{ inputs.vss-version }}
 
   create_release:
     runs-on: ubuntu-latest
@@ -37,6 +35,8 @@ jobs:
       - name: Display structure of downloaded files
         run: |
              ls -R build-artifacts
+      - name: Require populated ledger release artifact
+        run: test -s build-artifacts/vss_ledger.tar.gz
 
       - name: Create release
         id: create_release

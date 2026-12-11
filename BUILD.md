@@ -42,6 +42,14 @@ If you want to generate VSS artifacts (JSON, CSV, ...) similar to what is includ
 [VSS-releases](https://github.com/COVESA/vehicle_signal_specification/releases) you can do that with `make`.
 Check the [Makefile](Makefile) for available commands.
 
+### Identity ledger release artifact
+
+The populated identity ledger is version-controlled in [ledger](ledger/README.md).
+Install its pinned tooling with `python -m pip install -r scripts/ledger-requirements.txt`.
+After changing the specification, run `make ledger-update` and commit the generated
+ledger changes with it. `make ledger` validates the ledger and produces
+`vss_ledger.tar.gz`, which is attached by the draft-release workflow.
+
 An example to generate CSV from the *.vspec files in your current branch is:
 
 ```
