@@ -112,6 +112,7 @@ class LedgerTests(unittest.TestCase):
         ledger.check_census(self.ledger, self.snapshot)
 
     def test_archive_is_reproducible(self):
+        (self.ledger / "README.md").write_text("Ledger documentation.\n", encoding="utf-8")
         first, second = self.root / "first.tar.gz", self.root / "second.tar.gz"
         ledger.package(self.ledger, first)
         for path in (self.ledger / "tables").glob("*.csv"):
@@ -120,6 +121,7 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(first.read_bytes(), second.read_bytes())
         with tarfile.open(first) as archive:
             names = archive.getnames()
+            self.assertEqual(names, sorted(names))
             self.assertIn("ledger/tables/concepts.csv", names)
             self.assertIn("ledger/history/0000.json.gz", names)
             self.assertTrue(all(item.mtime == 0 for item in archive.getmembers()))

@@ -180,7 +180,7 @@ def bootstrap(ledger: Path, source: Path, work: Path, tag: str) -> None:
 def package(ledger: Path, output: Path) -> None:
     buffer = io.BytesIO()
     with tarfile.open(fileobj=buffer, mode="w") as archive:
-        for path in sorted(ledger.rglob("*")):
+        for path in sorted(ledger.rglob("*"), key=lambda item: item.relative_to(ledger).as_posix()):
             if not path.is_file():
                 continue
             data = path.read_bytes() if path.suffix == ".gz" else path.read_text(encoding="utf-8").encode("utf-8")
