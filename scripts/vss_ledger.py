@@ -13,6 +13,7 @@ import gzip
 import io
 import json
 import logging
+import os
 import shutil
 import subprocess
 import sys
@@ -47,6 +48,7 @@ def compose(source: Path, output: Path) -> None:
             "--output-dir", str(output),
         ],
         check=True,
+        env={**os.environ, "PYTHONUTF8": "1"},
     )
     for path in output.glob("*.vspec"):
         path.write_text(HEADER + path.read_text(encoding="utf-8"), encoding="utf-8", newline="\n")

@@ -46,6 +46,8 @@ schemas, serial uniqueness, URI encoding, and foreign keys through ModL.
 The draft-release workflow downloads this artifact alongside the other build
 artifacts and attaches it to every new release. Existing releases are not modified.
 Archive entries and gzip timestamps are normalized for reproducible packaging.
+Composition runs in Python UTF-8 mode so non-ASCII definitions are preserved
+consistently on Windows and Linux.
 
 ## Namespace and authority
 

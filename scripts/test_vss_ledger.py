@@ -16,6 +16,8 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+import yaml
+
 from modl.ir import DiffReportValidationError
 from modl.ledger import empty_ledger, read_ledger, write_ledger
 
@@ -137,6 +139,27 @@ class LedgerTests(unittest.TestCase):
         write_ledger({**tables, "concepts": concepts}, self.ledger / "tables")
         with self.assertRaisesRegex(ValueError, "1 missing, 1 extra"):
             ledger.check_census(self.ledger, self.snapshot)
+
+    def test_composition_preserves_utf8_quantity_definitions(self):
+        source = self.root / "source"
+        spec = source / "spec"
+        spec.mkdir(parents=True)
+        shutil.copyfile(self.snapshot / "model.vspec", spec / "VehicleSignalSpecification.vspec")
+        (spec / "VehicleDataTypes.vspec").write_text(
+            "VehicleDataTypes:\n  type: branch\n  description: Custom data types.\n", encoding="utf-8"
+        )
+        definition = "Three\u2011dimensional extent."
+        (spec / "quantities.yaml").write_text(
+            f"volume:\n  definition: {definition}\n", encoding="utf-8"
+        )
+        (spec / "units.yaml").write_text(
+            "km/h:\n  definition: Kilometers per hour.\n  quantity: volume\n  unit: km/h\n"
+            "  allowed-datatypes: [numeric]\n", encoding="utf-8"
+        )
+        output = self.root / "composed"
+        ledger.compose(source, output)
+        quantities = yaml.safe_load((output / "quantities.yaml").read_text(encoding="utf-8"))
+        self.assertEqual(quantities["volume"]["definition"], definition)
 
 
 if __name__ == "__main__":

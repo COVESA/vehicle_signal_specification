@@ -81,7 +81,7 @@ voltage:
   definition: For a conductor, scalar quantity given by the electric potential difference
     Vab (6-11.2) between two points a and b respectively (IEC 80000-6:2022)
 volume:
-  definition: Extent of a threeâ€‘dimensional geometrical shape (ISO 80000-3:2019)
+  definition: Extent of a three‑dimensional geometrical shape (ISO 80000-3:2019)
 volume-flow-rate:
   definition: Scalar quantity characterizing the total flow through the two-dimensional
     domain A with the normal vector en of a flowing fluid with velocity v as an integral

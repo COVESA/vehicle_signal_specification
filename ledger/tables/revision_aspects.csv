@@ -333,7 +333,7 @@ https://www.covesa.global/model/vss#revisions/4n,definition,added,,"""Partial de
 https://www.covesa.global/model/vss#revisions/4o,definition,added,,"""Quantity described by the scalar product M*eQ where M is moment of force and eQ is unit vector of direction with respect to which the torque is considered (ISO 80000-4:2019)""",
 https://www.covesa.global/model/vss#revisions/4p,definition,added,,"""Vector quantity giving the rate of change of a position vector (ISO 80000-3:2019)""",
 https://www.covesa.global/model/vss#revisions/4q,definition,added,,"""For a conductor, scalar quantity given by the electric potential difference Vab (6-11.2) between two points a and b respectively (IEC 80000-6:2022)""",
-https://www.covesa.global/model/vss#revisions/4r,definition,added,,"""Extent of a three\u00e2\u20ac\u2018dimensional geometrical shape (ISO 80000-3:2019)""",
+https://www.covesa.global/model/vss#revisions/4r,definition,added,,"""Extent of a three\u2011dimensional geometrical shape (ISO 80000-3:2019)""",
 https://www.covesa.global/model/vss#revisions/4s,definition,added,,"""Scalar quantity characterizing the total flow through the two-dimensional domain A with the normal vector en of a flowing fluid with velocity v as an integral (ISO 80000-4:2019)""",
 https://www.covesa.global/model/vss#revisions/4t,definition,added,,"""TBD""",
 https://www.covesa.global/model/vss#revisions/4u,definition,added,,"""Process quantity describing the total action of a force F along a continuous curve in three-dimensional space with infinitesimal displacement dr, as a line integral of their scalar product (ISO 80000-4:2019)""",
