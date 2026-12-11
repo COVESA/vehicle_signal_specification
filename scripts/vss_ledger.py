@@ -118,8 +118,13 @@ def check(ledger: Path, source: Path, work: Path) -> None:
     check_tables(ledger, work / "replayed")
     current = work / "current"
     compose(source, current)
-    if diff_folders(ledger / "snapshot", current)["changes"]:
-        raise ValueError("Ledger snapshot is stale. Run python scripts/vss_ledger.py update and commit the result.")
+    changes = diff_folders(ledger / "snapshot", current)["changes"]
+    if changes:
+        details = json.dumps(changes[:3], ensure_ascii=True)[:4000]
+        raise ValueError(
+            "Ledger snapshot is stale. Run python scripts/vss_ledger.py update and commit the result. "
+            f"First changes: {details}"
+        )
     check_census(ledger, current)
 
 
