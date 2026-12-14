@@ -9,3 +9,4 @@ __pycache__/
 
 # Generated files
 vss_rel_*
+/ledger-build/
