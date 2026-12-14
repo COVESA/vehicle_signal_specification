@@ -42,6 +42,60 @@ The seed is the starting state until the first release publishes its ledger. It 
 never edited by hand. Earlier releases are not assigned identities retrospectively
 without validated mappings.
 
+## Release workflow
+
+Every build continues the ledger of the previous release; ledger tables are never
+edited by hand. `make ledger` runs:
+
+1. `ledger-diff`: `vspec diff` from the previous release snapshot to `compose/`.
+2. `ledger-sync`: `modl sync --strict` on a fresh copy of the previous release ledger.
+3. `ledger-export`: `modl export bindings` writes a binding overlay. `vss.json` and
+   `vss.csv` carry the binding serial of each signal in the extended attribute
+   `binding`; the full identifier is
+   `https://www.covesa.global/model/vss#bindings/<binding>`.
+4. Packages the tables as `vss_ledger.tar.gz`.
+
+The previous release state is selected by
+[scripts/ledger_previous_release.py](../scripts/ledger_previous_release.py) and
+extracted to `prev_release/`:
+
+* The previous release is the highest published (non-draft) GitHub release whose
+  version is below the release being built, counting release candidates
+  (`6.1rc3 < 6.1 < 6.2rc0`). Releases are compared by version, not by git ancestry,
+  because release tags are created on release branches.
+* Without a target version (pull requests and pushes) the highest published release
+  is used.
+* The ledger `vss_ledger.tar.gz` and the snapshot `vss_compose.tar.gz` must come
+  from the same release. Releases without a ledger are skipped. For v6.1 and
+  older, the seed is minted from tag v6.1 (`make ledger-seed`). Once a release
+  has published its ledger, later builds no longer depend on the seed.
+
+`make ledger-check` compares the new ledger with the previous one, writes a
+summary to the CI job summary, and fails on these findings:
+
+| Code | Finding |
+| --- | --- |
+| LEDGER-01 | Missing table or changed table columns |
+| LEDGER-02 | More than one namespace |
+| LEDGER-03 | Duplicate identifier or serial |
+| LEDGER-04 | Record of the previous ledger missing |
+| LEDGER-05 | Identifying column of an existing record changed |
+| LEDGER-06 | Status transition other than ACTIVE to SUPERSEDED or REMOVED |
+| LEDGER-07 | Revision aspect or contract reference of the previous ledger lost or changed |
+| LEDGER-08 | Reference to an unknown record |
+| LEDGER-09 | Active record referring to a retired record |
+| LEDGER-10 | Runtime path bound by more than one active binding |
+
+The summary also lists new, superseded, and removed records and the `modl adapt`
+compatibility report. A draft release (`create_draft_release.yml`) builds with
+its version as target and fails without `vss_ledger.tar.gz`.
+
+Releases from maintenance branches (`release/X.Y`) continue the highest published
+release below their version, the same as `master`. If a maintenance release and a
+`master` release both mint identities from the same previous ledger, their serials
+overlap. Until multi-branch maintenance is settled (see #634), publish releases in
+version order and do not mint identities on maintenance branches.
+
 ## Namespace and authority
 
 This contribution proposes `https://www.covesa.global/model/vss#` for maintainer

@@ -30,5 +30,8 @@ A release is tagged in git with the tag:
 
 where [m.n] is the release number.
 
+Each release continues the identity ledger of the previous release and publishes it
+as `vss_ledger.tar.gz`, see [ledger/README.md](ledger/README.md).
+
 Detailed instructions on how releases are created can be found in the
 [Release Instructions and Checklist](https://github.com/COVESA/vehicle_signal_specification/wiki/Release-Instructions-and-Checklist).

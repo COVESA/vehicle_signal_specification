@@ -5,6 +5,12 @@ on:
   pull_request:
   workflow_dispatch:
   workflow_call:
+    inputs:
+      vss-version:
+        description: "Version being released; its ledger continues the highest published release below it"
+        type: string
+        required: false
+        default: ""
 
 env:
   # Version shall generally correspond to latest released version
@@ -40,6 +46,9 @@ jobs:
 
     steps:
       - uses: actions/checkout@v6
+        with:
+          # Without a published release ledger the seed is minted from tag v6.1, which is not on master.
+          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PYTHON_VERSION }}
@@ -50,11 +59,25 @@ jobs:
           python -m pip --quiet --no-input install --upgrade pip
           python -m pip --quiet --no-input install --upgrade  wheel
           ./scripts/install_vss_tools.sh
+          # ModL only; vss-tools stays as selected by install_vss_tools.sh
+          python -m pip --quiet --no-input install $(grep '^ddmodl' scripts/ledger-requirements.txt)
           echo done!
+
+      - name: Test ledger scripts
+        run: python -m unittest discover -s scripts -p "test_ledger_*.py"
+
+      - name: Fetch ledger of the previous release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET: ${{ inputs.vss-version }}
+        run: python scripts/ledger_previous_release.py ${TARGET:+--target "$TARGET"}
 
       - name: Test mandatory targets
         run: |
           make mandatory_targets
+
+      - name: Check ledger continuity
+        run: make ledger-check
 
       - name: "Uploading  artifacts"
         uses: actions/upload-artifact@v7
@@ -73,6 +96,7 @@ jobs:
             vss_apigear.tar.gz
             vss_graphql.tar.gz
             vss_graphql_modular.tar.gz
+            vss_ledger.tar.gz
           if-no-files-found: error
 
       - name: Prepare for CSV check

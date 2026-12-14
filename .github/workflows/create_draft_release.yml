@@ -37,6 +37,8 @@ jobs:
       - name: Display structure of downloaded files
         run: |
              ls -R build-artifacts
+      - name: Require ledger release artifact
+        run: test -s build-artifacts/vss_ledger.tar.gz
 
       - name: Create release
         id: create_release
