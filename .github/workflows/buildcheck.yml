@@ -12,6 +12,28 @@ env:
   PYTHON_VERSION: "3.14"
 
 jobs:
+  ledgerseed:
+    name: Ledger Seed Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # The seed is minted from release tag v6.1, which is not on master.
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Install pinned ledger tooling
+        run: python -m pip --no-input install -r scripts/ledger-requirements.txt
+      - name: Mint the ledger seed twice and compare
+        run: make ledger-seed-check
+      - name: Upload the ledger seed for review
+        uses: actions/upload-artifact@v7
+        with:
+          name: vss-ledger-seed
+          path: ledger-build/seed/ledger
+          if-no-files-found: error
+
   buildtest:
     name: Build Test
     runs-on: ubuntu-latest

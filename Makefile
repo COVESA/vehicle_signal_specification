@@ -3,6 +3,7 @@
 #
 
 .PHONY: clean all avro mandatory_targets json yaml csv ddsidl tests binary protobuf ttl s2dm s2dm-modular ocf c overlays id jsonschema
+.PHONY: ledger-seed ledger-seed-check
 
 all: clean mandatory_targets optional_targets
 
@@ -23,6 +24,13 @@ VSS_VERSION ?= 0.0
 COMMON_ARGS=-u ./spec/units.yaml --strict
 COMMON_VSPEC_ARG=-s ./spec/VehicleSignalSpecification.vspec
 COMMON_DATATYPES_ARG=-t ./spec/VehicleDataTypes.vspec
+
+# Identity ledger, see ledger/README.md
+LEDGER_BUILD_DIR := ledger-build
+LEDGER_SEED_TAG := v6.1
+LEDGER_SEED_BUILD := $(LEDGER_BUILD_DIR)/seed
+LEDGER_CONFIG = --model-metadata ledger/metadata.yaml --breaking-aspects ledger/breaking-aspects.yaml
+export PYTHONUTF8 := 1
 
 
 # Exporters
@@ -65,6 +73,29 @@ json-noexpand:
 jsonschema:
 	vspec export jsonschema ${COMMON_ARGS} ${COMMON_VSPEC_ARG} -o vss.jsonschema
 
+# Mints the initial ledger from the seed release: compose -> first-run diff -> modl sync.
+ledger-seed:
+	rm -rf $(LEDGER_SEED_BUILD)
+	mkdir -p $(LEDGER_SEED_BUILD)/source
+	git archive $(LEDGER_SEED_TAG) spec | tar -x -C $(LEDGER_SEED_BUILD)/source
+	vspec compose --strict \
+		--vspec $(LEDGER_SEED_BUILD)/source/spec/VehicleSignalSpecification.vspec \
+		--units $(LEDGER_SEED_BUILD)/source/spec/units.yaml \
+		--quantities $(LEDGER_SEED_BUILD)/source/spec/quantities.yaml \
+		--types $(LEDGER_SEED_BUILD)/source/spec/VehicleDataTypes.vspec \
+		--output-dir $(LEDGER_SEED_BUILD)/snapshot
+	vspec diff --current $(LEDGER_SEED_BUILD)/snapshot --output $(LEDGER_SEED_BUILD)/diff.json
+	modl sync --strict --ledger-dir $(LEDGER_SEED_BUILD)/ledger $(LEDGER_CONFIG) \
+		--diff-report $(LEDGER_SEED_BUILD)/diff.json
+
+# The seed is not committed, so every build must mint exactly the same seed: mint twice and compare.
+ledger-seed-check: ledger-seed
+	rm -rf $(LEDGER_SEED_BUILD)-first
+	mv $(LEDGER_SEED_BUILD) $(LEDGER_SEED_BUILD)-first
+	$(MAKE) ledger-seed
+	diff -r $(LEDGER_SEED_BUILD)-first/ledger $(LEDGER_SEED_BUILD)/ledger
+	diff -r $(LEDGER_SEED_BUILD)-first/snapshot $(LEDGER_SEED_BUILD)/snapshot
+
 plantuml:
 	vspec export plantuml ${COMMON_ARGS} ${COMMON_VSPEC_ARG} -o vss.puml
 
@@ -105,3 +136,4 @@ clean:
 	rm -rf samm
 	rm -rf graphql
 	rm -rf graphql_modular
+	rm -rf $(LEDGER_BUILD_DIR)
