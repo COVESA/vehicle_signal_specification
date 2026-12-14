@@ -42,6 +42,9 @@ If you want to generate VSS artifacts (JSON, CSV, ...) similar to what is includ
 [VSS-releases](https://github.com/COVESA/vehicle_signal_specification/releases) you can do that with `make`.
 Check the [Makefile](Makefile) for available commands.
 
+`make json`, `make csv`, and `make ledger` build the identity ledger and need the tools in
+[scripts/ledger-requirements.txt](scripts/ledger-requirements.txt), see [ledger/README.md](ledger/README.md).
+
 An example to generate CSV from the *.vspec files in your current branch is:
 
 ```
