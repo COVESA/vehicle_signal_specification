@@ -21,13 +21,13 @@ DistractionLevel:
 IsEyesOnRoad:
   datatype: boolean
   type: sensor
-  description: Indicates whether the driver's eyes are on the road. True = eyes on road; False = eyes not on road.
+  description: Indicates whether the driver's eyes are on the road. True = eyes on road, False = eyes not on road.
 
 IsHandsOnWheel:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the driver's hands are on the steering wheel. True = hands on steering wheel; False = hands not on
+    Indicates whether the driver's hands are on the steering wheel. True = hands on steering wheel, False = hands not on
     steering wheel.
 
 AttentiveProbability:

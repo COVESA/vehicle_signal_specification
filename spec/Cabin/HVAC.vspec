@@ -21,22 +21,22 @@ Station:
 IsRecirculationActive:
   datatype: boolean
   type: actuator
-  description: Indicates whether air recirculation of the HVAC system is active. True = active; False = not active.
+  description: Indicates whether air recirculation of the HVAC system is active. True = active, False = not active.
 
 IsFrontDefrosterActive:
   datatype: boolean
   type: actuator
-  description: Indicates whether the front defroster is active. True = active; False = not active.
+  description: Indicates whether the front defroster is active. True = active, False = not active.
 
 IsRearDefrosterActive:
   datatype: boolean
   type: actuator
-  description: Indicates whether the rear defroster is active. True = active; False = not active.
+  description: Indicates whether the rear defroster is active. True = active, False = not active.
 
 IsAirConditioningActive:
   datatype: boolean
   type: actuator
-  description: Indicates whether air conditioning is active. True = active; False = not active.
+  description: Indicates whether air conditioning is active. True = active, False = not active.
 
 AmbientAirTemperature:
   datatype: float

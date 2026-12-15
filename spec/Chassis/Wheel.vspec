@@ -23,7 +23,7 @@ Brake.FluidLevel:
 Brake.IsFluidLevelLow:
   datatype: boolean
   type: sensor
-  description: Indicates whether the brake fluid level is low. True = low; False = not low.
+  description: Indicates whether the brake fluid level is low. True = low, False = not low.
 
 Brake.PadWear:
   datatype: uint8
@@ -35,7 +35,7 @@ Brake.PadWear:
 Brake.IsBrakesWorn:
   datatype: boolean
   type: sensor
-  description: Indicates whether the brake pads are worn. True = worn; False = not worn.
+  description: Indicates whether the brake pads are worn. True = worn, False = not worn.
 
 #
 # Tire
@@ -52,7 +52,7 @@ Tire.Pressure:
 Tire.IsPressureLow:
   datatype: boolean
   type: sensor
-  description: Indicates whether the tire pressure is low. True = low; False = not low.
+  description: Indicates whether the tire pressure is low. True = low, False = not low.
 
 Tire.Temperature:
   datatype: float

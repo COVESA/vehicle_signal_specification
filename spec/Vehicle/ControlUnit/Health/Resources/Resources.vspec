@@ -16,12 +16,12 @@ Power:
   unit: W
   description: Power consumption of the control unit.
 
-# Human check of description required: unclear which temperature (chip, board, housing) is measured
 Temperature:
   datatype: float
   type: sensor
   unit: Celsius
   description: Temperature of the control unit.
+  comment: Which temperature (chip, board, housing) the measurement refers to is implementation dependent.
 
 Utilization:
   type: branch

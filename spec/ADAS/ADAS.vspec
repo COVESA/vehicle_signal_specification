@@ -93,7 +93,7 @@ CruiseControl.IsAdaptive:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether the cruise control system is adaptive, i.e. keeps a distance to the lead vehicle. True = adaptive;
+    Indicates whether the cruise control system is adaptive, i.e. keeps a distance to the lead vehicle. True = adaptive,
     False = not adaptive.
 
 CruiseControl.AdaptiveDistanceSet:

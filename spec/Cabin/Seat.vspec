@@ -32,7 +32,7 @@ OccupancyStatus:
 IsBelted:
   datatype: boolean
   type: sensor
-  description: Indicates whether the seat belt is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the seat belt is engaged. True = engaged, False = not engaged.
 
 SeatBeltHeight:
   datatype: uint16
@@ -91,8 +91,8 @@ Backrest.Recline:
   type: actuator
   unit: degrees
   description: >-
-    Backrest recline compared to seat z-axis (seat vertical axis). 0 degrees = upright/vertical backrest; negative
-    degrees = forward recline; positive degrees = backward recline.
+    Backrest recline compared to seat z-axis (seat vertical axis). 0 degrees = upright/vertical backrest, negative
+    degrees = forward recline, positive degrees = backward recline.
   comment:
     Seat z-axis depends on seat tilt. This means that movement of backrest due to seat tilting will not
     affect Backrest.Recline as long as the angle between Seating and Backrest are constant.
@@ -234,7 +234,7 @@ Headrest.Angle:
   type: actuator
   unit: degrees
   description: >-
-    Headrest angle relative to the backrest. 0 degrees = parallel to backrest; positive degrees = tilted forward.
+    Headrest angle relative to the backrest. 0 degrees = parallel to backrest, positive degrees = tilted forward.
 
 Airbag:
   type: branch
@@ -243,12 +243,12 @@ Airbag:
 Airbag.IsEnabled:
   datatype: boolean
   type: sensor
-  description: Indicates whether the airbag is enabled. True = enabled; False = not enabled.
+  description: Indicates whether the airbag is enabled. True = enabled, False = not enabled.
 
 Airbag.IsDeployed:
   datatype: boolean
   type: sensor
-  description: Indicates whether the airbag is deployed. True = deployed; False = not deployed.
+  description: Indicates whether the airbag is deployed. True = deployed, False = not deployed.
 
 # Human check of description required: Description circular text; nature of the neck scarf needs a domain expert
 NeckScarf:
@@ -264,146 +264,146 @@ NeckScarf:
 IsWarmerSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the warmer switch of the seat heater is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the warmer switch of the seat heater is engaged. True = engaged, False = not engaged.
   comment: Affects the property (HeatingCooling).
 
 IsCoolerSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the cooler switch of the seat heater is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the cooler switch of the seat heater is engaged. True = engaged, False = not engaged.
   comment: Affects the property (HeatingCooling).
 
 IsForwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the seat forward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the seat forward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Position).
 
 IsBackwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the seat backward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the seat backward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Position).
 
 IsUpSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the seat up switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the seat up switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Height).
 
 IsDownSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the seat down switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the seat down switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Height).
 
 IsTiltForwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the seat tilt forward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the seat tilt forward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Tilt).
 
 IsTiltBackwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the seat tilt backward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the seat tilt backward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Tilt).
 
 Backrest.IsReclineForwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the backrest recline forward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the backrest recline forward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.Recline).
 
 Backrest.IsReclineBackwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the backrest recline backward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the backrest recline backward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.Recline).
 
 Backrest.IsMoreLumbarSupportSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the switch for more lumbar support is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the switch for more lumbar support is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.LumbarSupport).
 
 Backrest.IsLessLumbarSupportSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the switch for less lumbar support is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the switch for less lumbar support is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.LumbarSupport).
 
 Backrest.IsLumbarUpSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the lumbar up switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the lumbar up switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.LumbarSupport).
 
 Backrest.IsLumbarDownSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the lumbar down switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the lumbar down switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.LumbarSupport).
 
 Backrest.IsMoreSideBolsterSupportSwitchEngaged:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether the switch for more side bolster support is engaged. True = engaged; False = not engaged.
+    Indicates whether the switch for more side bolster support is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.SideBolsterSupport).
 
 Backrest.IsLessSideBolsterSupportSwitchEngaged:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether the switch for less side bolster support is engaged. True = engaged; False = not engaged.
+    Indicates whether the switch for less side bolster support is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Backrest.SideBolsterSupport).
 
 Seating.IsForwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the switch to increase seating length is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the switch to increase seating length is engaged. True = engaged, False = not engaged.
 
 Seating.IsBackwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the switch to decrease seating length is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the switch to decrease seating length is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Seating.Length).
 
 Headrest.IsUpSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the headrest up switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the headrest up switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Headrest.Height).
 
 Headrest.IsDownSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the headrest down switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the headrest down switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Headrest.Height).
 
 Headrest.IsForwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the headrest forward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the headrest forward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Headrest.Angle).
 
 Headrest.IsBackwardSwitchEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the headrest backward switch is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the headrest backward switch is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Headrest.Angle).
 
 IsIncreaseMassageLevelSwitchEngaged:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether the switch to increase the massage level is engaged. True = engaged; False = not engaged.
+    Indicates whether the switch to increase the massage level is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Massage.Level).
 
 IsDecreaseMassageLevelSwitchEngaged:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether the switch to decrease the massage level is engaged. True = engaged; False = not engaged.
+    Indicates whether the switch to decrease the massage level is engaged. True = engaged, False = not engaged.
   comment: Affects the property (Massage.Level).

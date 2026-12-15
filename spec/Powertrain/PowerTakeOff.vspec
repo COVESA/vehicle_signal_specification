@@ -19,4 +19,4 @@ PowerTakeOffs.IsEngagedAtLeastOne:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether at least one power take-off (PTO) is engaged. True = at least one engaged; False = none engaged.
+    Indicates whether at least one power take-off (PTO) is engaged. True = at least one engaged, False = none engaged.

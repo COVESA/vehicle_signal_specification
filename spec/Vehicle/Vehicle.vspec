@@ -174,7 +174,7 @@ VehicleIdentification.OptionalExtras:
   datatype: string[]
   type: attribute
   description: Car equipment options that are not installed as standard by the manufacturer.
-  comment: Allowed values are not standardized; each OEM can specify detailed descriptions of array elements.
+  comment: Allowed values are not standardized, each OEM can specify detailed descriptions of array elements.
 #
 # Vehicle signals
 #
@@ -259,13 +259,13 @@ IsBrokenDown:
   description: >-
     Indicates whether the vehicle has broken down or a similar event is causing it to stop on the road, possibly posing
     a risk to other road users. True = vehicle broken down on the road, due to e.g. engine problems, flat tire, out of
-    gas, or brake problems; False = vehicle not broken down.
+    gas, or brake problems, False = vehicle not broken down.
   comment: Actual criteria and method used to decide if a vehicle is broken down is implementation specific.
 
 IsMoving:
   datatype: boolean
   type: sensor
-  description: Indicates whether the vehicle is moving. True = moving; False = stationary.
+  description: Indicates whether the vehicle is moving. True = moving, False = stationary.
 
 AverageSpeed:
   datatype: float
@@ -488,7 +488,7 @@ Trailer:
 Trailer.IsConnected:
   datatype: boolean
   type: sensor
-  description: Indicates whether a trailer is connected to the vehicle. True = connected; False = not connected.
+  description: Indicates whether a trailer is connected to the vehicle. True = connected, False = not connected.
 
 #
 # Location
@@ -579,28 +579,28 @@ CurrentLocation.GNSSReceiver.MountingPosition.X:
   type: attribute
   unit: mm
   description: >-
-    Mounting position of the GNSS receiver antenna along the X-axis of the vehicle coordinate system. Positive values =
-    forward of rear axle; negative values = backward of rear axle.
-  comment: Axis definitions according to ISO 8855. Origin at center of (first) rear axle.
+    Mounting position of the GNSS receiver antenna along the X-axis of the vehicle coordinate system defined by ISO
+    8855. Positive values = forward of rear axle, negative values = backward of rear axle.
+  comment: Origin at center of (first) rear axle.
 
 CurrentLocation.GNSSReceiver.MountingPosition.Y:
   datatype: int16
   type: attribute
   unit: mm
   description: >-
-    Mounting position of the GNSS receiver antenna along the Y-axis of the vehicle coordinate system. Positive values =
-    left of origin; negative values = right of origin. Left/right is as seen from driver perspective, i.e. by a person
-    looking forward.
-  comment: Axis definitions according to ISO 8855. Origin at center of (first) rear axle.
+    Mounting position of the GNSS receiver antenna along the Y-axis of the vehicle coordinate system defined by ISO
+    8855. Positive values = left of origin, negative values = right of origin. Left/right is as seen from driver
+    perspective, i.e. by a person looking forward.
+  comment: Origin at center of (first) rear axle.
 
 CurrentLocation.GNSSReceiver.MountingPosition.Z:
   datatype: int16
   type: attribute
   unit: mm
   description: >-
-    Mounting position of the GNSS receiver antenna along the Z-axis of the vehicle coordinate system. Positive values =
-    above center of rear axle; negative values = below center of rear axle.
-  comment: Axis definitions according to ISO 8855. Origin at center of (first) rear axle.
+    Mounting position of the GNSS receiver antenna along the Z-axis of the vehicle coordinate system defined by ISO
+    8855. Positive values = above center of rear axle, negative values = below center of rear axle.
+  comment: Origin at center of (first) rear axle.
 
 CurrentDateTime:
   datatype: string

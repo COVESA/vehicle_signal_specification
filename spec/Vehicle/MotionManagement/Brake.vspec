@@ -38,7 +38,7 @@ VehicleForceDistributionFrontMaximum:
   max: 100
   description: >-
     Maximum distribution range request of FxWhlSum to front axle. 0% = complete longitudinal brake force shall be
-    shifted to rear axle; 50% = at most 50% shall be shifted to front axle; 100% = complete longitudinal brake force may
+    shifted to rear axle, 50% = at most 50% shall be shifted to front axle, 100% = complete longitudinal brake force may
     be shifted to front axle.
 
 VehicleForceDistributionFrontMinimum:
@@ -49,7 +49,7 @@ VehicleForceDistributionFrontMinimum:
   max: 100
   description: >-
     Minimum distribution range request of FxWhlSum to front axle. 0% = complete longitudinal brake force may be shifted
-    to rear axle; 50% = at least 50% shall be shifted to front axle; 100% = complete longitudinal brake force shall be
+    to rear axle, 50% = at least 50% shall be shifted to front axle, 100% = complete longitudinal brake force shall be
     shifted to front axle.
 
 Axle:

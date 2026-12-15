@@ -30,7 +30,7 @@ IsChildLockActive:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the door child lock is active. True = door cannot be opened from inside; False = door can be
+    Indicates whether the door child lock is active. True = door cannot be opened from inside, False = door can be
     opened from inside.
 
 #

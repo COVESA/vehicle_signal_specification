@@ -34,7 +34,7 @@ IsServiceDue:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the vehicle needs service of any kind. True = service needed now or in the near future; False = no
+    Indicates whether the vehicle needs service of any kind. True = service needed now or in the near future, False = no
     known need for service.
 
 #

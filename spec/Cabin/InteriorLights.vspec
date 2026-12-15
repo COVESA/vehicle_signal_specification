@@ -16,12 +16,12 @@
 IsGloveBoxOn:
   datatype: boolean
   type: actuator
-  description: Indicates whether the glove box light is on. True = on; False = off.
+  description: Indicates whether the glove box light is on. True = on, False = off.
 
 IsDomeOn:
   datatype: boolean
   type: actuator
-  description: Indicates whether the central dome light is on. True = on; False = off.
+  description: Indicates whether the central dome light is on. True = on, False = off.
 
 PerceivedAmbientLight:
   datatype: uint8
@@ -30,7 +30,7 @@ PerceivedAmbientLight:
   min: 0
   max: 100
   description: >-
-    Percentage of ambient light measured inside the cabin (e.g., by a sensor). 0 = no ambient light; 100 = full
+    Percentage of ambient light measured inside the cabin (e.g., by a sensor). 0 = no ambient light, 100 = full
     brightness.
   comment: >-
     V4.0 name changed from "AmbientLight" to "PerceivedAmbientLight". This is a read-only property that refers to the

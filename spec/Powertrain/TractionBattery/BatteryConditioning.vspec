@@ -36,7 +36,7 @@ BatteryConditioning.IsActive:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether battery conditioning is active, i.e. actively monitors battery temperature. True = active; False =
+    Indicates whether battery conditioning is active, i.e. actively monitors battery temperature. True = active, False =
     inactive.
   comment:
     This signal is typically true when mode is not INACTIVE and time is within defined
@@ -47,7 +47,7 @@ BatteryConditioning.IsOngoing:
   type: sensor
   description: >-
     Indicates whether battery conditioning is currently ongoing. True = the battery conditioning system is actively
-    heating or cooling the battery, or requesting heating or cooling; False = otherwise.
+    heating or cooling the battery, or requesting heating or cooling, False = otherwise.
   comment:
     When battery conditioning is active, but temperature is already within acceptable range so that
     no cooling or heating is needed then IsOngoing shall report False.
@@ -57,7 +57,7 @@ BatteryConditioning.RequestedMode:
   type: actuator
   allowed: ["INACTIVE", "FAST_CHARGING_PREPARATION", "DRIVING_PREPARATION"]
   description: >-
-    Requested mode for battery conditioning. FAST_CHARGING_PREPARATION = conditioning for fast charging;
+    Requested mode for battery conditioning. FAST_CHARGING_PREPARATION = conditioning for fast charging,
     DRIVING_PREPARATION = conditioning for driving.
   comment: The Mode and TargetTime can be used to calculate TargetTemperature and StartTime
 

@@ -12,7 +12,7 @@ RetarderTorqueMode:
   min: 0
   max: 14
   description: >-
-    Retarder torque mode that is currently generating, limiting, or controlling the torque. 0 = no request; 1-14 =
+    Retarder torque mode that is currently generating, limiting, or controlling the torque. 0 = no request, 1-14 =
     torque request or identified function controls retarder.
 
 ActualRetarderPercentTorque:

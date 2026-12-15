@@ -15,4 +15,4 @@ IsNetworkOK:
   type: sensor
   description: >-
     Indicates whether the network of the control unit is operating without problems. True = no network problems
-    detected; False = network problems detected.
+    detected, False = network problems detected.

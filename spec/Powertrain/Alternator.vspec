@@ -19,4 +19,4 @@ Alternators:
 Alternators.IsCharging:
   datatype: boolean
   type: sensor
-  description: Indicates whether the alternator is currently charging. True = charging; False = not charging.
+  description: Indicates whether the alternator is currently charging. True = charging, False = not charging.

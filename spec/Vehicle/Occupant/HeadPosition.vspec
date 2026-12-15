@@ -41,32 +41,29 @@ X:
   unit: mm
   description: >-
     Longitudinal position of head center, measured as mid eye position on the X-axis of the vehicle rear-axle coordinate
-    system. Positive values = forward of (first) rear-axle; negative values = backward of (first) rear-axle.
-  comment: >-
-    Vehicle rear-axle coordinate system as defined by ISO 23150:2023 section 3.7.12. Mid eye position refers to the
-    center of a line drawn between the centers of the driver's eyes.
+    system defined by ISO 23150:2023 section 3.7.12. Positive values = forward of (first) rear-axle, negative values =
+    backward of (first) rear-axle.
+  comment: Mid eye position refers to the center of a line drawn between the centers of the driver's eyes.
 
 Y:
   datatype: int16
   type: sensor
   unit: mm
   description: >-
-    Lateral position of head center, measured as mid eye position in the vehicle rear-axle coordinate system. Positive
-    values = left of rear-axle center; negative values = right of rear-axle center.
-  comment: >-
-    Vehicle rear-axle coordinate system as defined by ISO 23150:2023 section 3.7.12. Mid eye position refers to the
-    center of a line drawn between the centers of the driver's eyes.
+    Lateral position of head center, measured as mid eye position in the vehicle rear-axle coordinate system defined by
+    ISO 23150:2023 section 3.7.12. Positive values = left of rear-axle center, negative values = right of rear-axle
+    center.
+  comment: Mid eye position refers to the center of a line drawn between the centers of the driver's eyes.
 
 Z:
   datatype: int16
   type: sensor
   unit: mm
   description: >-
-    Height position of head center, measured as mid eye position in the vehicle rear-axle coordinate system. Positive
-    values = above center of rear-axle reference point; negative values = below center of rear-axle reference point.
-  comment: >-
-    Vehicle rear-axle coordinate system as defined by ISO 23150:2023 section 3.7.12. Mid eye position refers to the
-    center of a line drawn between the centers of the driver's eyes.
+    Height position of head center, measured as mid eye position in the vehicle rear-axle coordinate system defined by
+    ISO 23150:2023 section 3.7.12. Positive values = above center of rear-axle reference point, negative values = below
+    center of rear-axle reference point.
+  comment: Mid eye position refers to the center of a line drawn between the centers of the driver's eyes.
 
 Yaw:
   datatype: float
@@ -75,10 +72,9 @@ Yaw:
   min: -180
   max: 180
   description: >-
-    Head yaw angle, measured from the vehicle sprung mass X-axis to the head X-axis, around the vehicle Z-axis
-    (right-hand rule). 0 = head in normal position; positive values = head turned left; negative values = head turned
-    right.
-  comment: Vehicle sprung mass axes as defined by ISO 23150:2023.
+    Head yaw angle, measured from the vehicle sprung mass X-axis defined by ISO 23150:2023 to the head X-axis, around
+    the vehicle Z-axis (right-hand rule). 0 = head in normal position, positive values = head turned left, negative
+    values = head turned right.
 
 Pitch:
   datatype: float
@@ -87,9 +83,9 @@ Pitch:
   min: -90
   max: 90
   description: >-
-    Head pitch angle, measured from the vehicle sprung mass XY-plane to the head X-axis. 0 = head in normal position;
-    positive values = head leaning up; negative values = head leaning down.
-  comment: Vehicle sprung mass axes as defined by ISO 23150:2023.
+    Head pitch angle, measured from the vehicle sprung mass XY-plane defined by ISO 23150:2023 to the head X-axis. 0 =
+    head in normal position, positive values = head leaning up, negative values = head leaning down.
+
 Roll:
   datatype: float
   type: sensor
@@ -97,5 +93,5 @@ Roll:
   min: -180
   max: 180
   description: >-
-    Head roll angle about the head X-axis (right-hand rule). 0 = head in normal position; positive values = head leaning
-    to the right; negative values = head leaning to the left.
+    Head roll angle about the head X-axis (right-hand rule). 0 = head in normal position, positive values = head leaning
+    to the right, negative values = head leaning to the left.

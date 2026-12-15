@@ -119,7 +119,7 @@ IsRunning:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the engine is running. True = engine is rotating (Speed > 0); False = engine is not rotating.
+    Indicates whether the engine is running. True = engine is rotating (Speed > 0), False = engine is not rotating.
 
 #
 # Engine rotations per minute
@@ -270,8 +270,9 @@ Torque:
 DieselExhaustFluid:
   type: branch
   description: >-
-    Diesel Exhaust Fluid (DEF) of the vehicle. May contain elements such as tank capacity, level, and remaining range.
-  comment: DEF is called AUS32 in ISO 22241. In retail and marketing other names are typically used for the fluid.
+    Diesel Exhaust Fluid (DEF) of the vehicle, called AUS32 in ISO 22241. May contain elements such as tank capacity,
+    level, and remaining range.
+  comment: In retail and marketing other names are typically used for the fluid.
 
 DieselExhaustFluid.Capacity:
   datatype: float
@@ -297,7 +298,7 @@ DieselExhaustFluid.IsLevelLow:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the Diesel Exhaust Fluid level is low. True = low; False = not low. Definition of low is vehicle
+    Indicates whether the Diesel Exhaust Fluid level is low. True = low, False = not low. Definition of low is vehicle
     dependent.
 
 #

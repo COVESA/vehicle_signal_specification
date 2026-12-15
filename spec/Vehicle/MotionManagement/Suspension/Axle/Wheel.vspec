@@ -15,7 +15,7 @@ DampingRateTarget:
   max: 100
   unit: percent
   description: >-
-    Damping rate request at given wheel. 0% = lowest possible damping rate; 100% = highest possible damping rate.
+    Damping rate request at given wheel. 0% = lowest possible damping rate, 100% = highest possible damping rate.
   comment: Alternative signal to DampingForceTarget.
 
 DampingRate:
@@ -25,7 +25,7 @@ DampingRate:
   max: 100
   unit: percent
   description: >-
-    Actuated damping rate at given wheel. 0% = lowest possible damping rate; 100% = highest possible damping rate.
+    Actuated damping rate at given wheel. 0% = lowest possible damping rate, 100% = highest possible damping rate.
   comment: Alternative signal to DampingForce.
 
 DampingForceTarget:

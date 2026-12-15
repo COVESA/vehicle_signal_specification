@@ -12,6 +12,6 @@
 IsLocked:
   datatype: boolean
   type: actuator
-  description: Indicates whether the item is locked. True = locked; False = unlocked.
+  description: Indicates whether the item is locked. True = locked, False = unlocked.
 
 #include MovableItem.vspec

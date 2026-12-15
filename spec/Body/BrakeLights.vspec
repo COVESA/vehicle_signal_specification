@@ -11,7 +11,7 @@ IsActive:
   type: actuator
   allowed: ["INACTIVE", "ACTIVE", "ADAPTIVE"]
   description: >-
-    Indicates if the brake light is active. INACTIVE = light is off; ACTIVE = light is on; ADAPTIVE = brake light is
+    Indicates if the brake light is active. INACTIVE = light is off, ACTIVE = light is on, ADAPTIVE = brake light is
     indicating emergency braking.
 
 IsDefect:

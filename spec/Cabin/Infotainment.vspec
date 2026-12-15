@@ -26,7 +26,7 @@ Media.Action:
       "SKIP_FORWARD",
       "SKIP_BACKWARD",
     ]
-  description: Last media action executed by the infotainment system.
+  description: Requested media action.
 
 Media.Played:
   type: branch
@@ -115,7 +115,7 @@ Navigation.IsDestinationReached:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the destination has been reached. True = reached; False = not reached. Shall be set to False if
+    Indicates whether the destination has been reached. True = reached, False = not reached. Shall be set to False if
     navigation is active and destination has not been reached.
 
 Navigation.DestinationSet:
@@ -167,7 +167,7 @@ Navigation.Map.IsAutoScaleModeUsed:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether auto-scaling mode is used for the map. True = auto-scaling mode used; False = manual-scaling mode
+    Indicates whether auto-scaling mode is used for the map. True = auto-scaling mode used, False = manual-scaling mode
     used.
   comment: >-
     Auto-scaling dynamically adjusts the zoom level of the map to provide an optimal view based on the current speed of
@@ -281,7 +281,7 @@ HMI.Brightness:
   min: 0
   max: 100
   description: >-
-    Brightness of the HMI, relative to supported range. 0 = lowest brightness possible; 100 = maximum brightness
+    Brightness of the HMI, relative to supported range. 0 = lowest brightness possible, 100 = maximum brightness
     possible.
   comment: The value 0 does not necessarily correspond to a turned off HMI,
     as it may not be allowed/supported to turn off the HMI completely.
@@ -296,7 +296,7 @@ HMI.IsScreenAlwaysOn:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether the screen is prevented from going black when no user action occurs. True = screen always on;
+    Indicates whether the screen is prevented from going black when no user action occurs. True = screen always on,
     False = screen may turn off.
 
 HMI.LastActionTime:

@@ -13,7 +13,7 @@
 IsLightOn:
   type: actuator
   datatype: boolean
-  description: Indicates whether the light is turned on. True = on; False = off.
+  description: Indicates whether the light is turned on. True = on, False = off.
 
 Intensity:
   type: actuator
@@ -22,7 +22,7 @@ Intensity:
   min: 1
   max: 100
   description: >-
-    Brightness of the light as a percentage of its maximum possible brightness. 1 = maximum attenuation; 100 = no
+    Brightness of the light as a percentage of its maximum possible brightness. 1 = maximum attenuation, 100 = no
     attenuation (i.e. full brightness).
   comment: Minimum value cannot be zero as on/off is controlled by the actuator IsLightOn. V4.0 moved from Cabin.Lights.AmbientLight.Intensity to enable individual control of lights via the SingleConfigurableLight.vspec.
 
@@ -30,4 +30,4 @@ Color:
   type: actuator
   datatype: string
   description: Hexadecimal color code represented as a 3-byte RGB (i.e. Red, Green, and Blue) value preceded by a hash symbol "#". Allowed range "#000000" to "#FFFFFF".
-  comment: For example; "#C0C0C0" = Silver, "#FFD700" = Gold, "#000000" = Black, "#FFFFFF" = White, etc.
+  comment: For example, "#C0C0C0" = Silver, "#FFD700" = Gold, "#000000" = Black, "#FFFFFF" = White, etc.

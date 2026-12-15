@@ -59,7 +59,7 @@ Sunroof.Position:
   unit: percent
   min: -100
   max: 100
-  description: Sunroof position. 0 = Fully closed. 100 = Fully opened. -100 = Fully tilted.
+  description: Sunroof position. 0 = fully closed, 100 = fully opened, -100 = fully tilted.
 
 #
 # Sunroof controlling switch.

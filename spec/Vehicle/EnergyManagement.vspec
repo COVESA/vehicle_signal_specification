@@ -18,14 +18,14 @@ EnergyManagement.IsEnabled:
   datatype: boolean
   type: actuator
   description: >-
-    Enables or disables execution of predictive energy optimization functions. True = enabled; False = disabled.
+    Enables or disables execution of predictive energy optimization functions. True = enabled, False = disabled.
   comment: The feature can only be enabled if a destination has been set by Vehicle.Cabin.Infotainment.Navigation.
 
 EnergyManagement.IsRecalculationRequest:
   datatype: boolean
   type: actuator
   description: >-
-    Requests a recalculation of the prediction. True = recalculation requested; False = no recalculation requested. The
+    Requests a recalculation of the prediction. True = recalculation requested, False = no recalculation requested. The
     request shall be reset when a new prediction has been received.
 
 EnergyManagement.SetpointArraySize:

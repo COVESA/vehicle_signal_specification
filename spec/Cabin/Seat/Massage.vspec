@@ -9,7 +9,7 @@
 IsAvailable:
   datatype: boolean
   type: attribute
-  description: Indicates whether the seat has massage capability. True = capable; False = not capable.
+  description: Indicates whether the seat has massage capability. True = capable, False = not capable.
 
 Level:
   datatype: uint8
@@ -17,7 +17,7 @@ Level:
   min: 0
   max: 100
   unit: percent
-  description: Seat massage level. 0 = off; 100 = maximum massage.
+  description: Seat massage level. 0 = off, 100 = maximum massage.
 
 Status:
   datatype: string

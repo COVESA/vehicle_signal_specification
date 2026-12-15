@@ -85,11 +85,9 @@ Axle.SteeringAngle:
   type: sensor
   unit: degrees
   description: >-
-    Steering angle of the axle in the single track two-axle model. Positive = degrees to the left; negative = degrees to
-    the right.
-  comment: >-
-    Single track two-axle model steering angle refers to the angle that a centrally mounted wheel would have. The angle
-    is defined according to ISO 8855.
+    Steering angle of the axle in the single track two-axle model according to ISO 8855. Positive = degrees to the left,
+    negative = degrees to the right.
+  comment: Single track two-axle model steering angle refers to the angle that a centrally mounted wheel would have.
 
 Axle.Weight:
   datatype: uint16
@@ -155,13 +153,13 @@ ParkingBrake:
 ParkingBrake.IsEngaged:
   datatype: boolean
   type: actuator
-  description: Indicates whether the parking brake is engaged. True = engaged; False = not engaged.
+  description: Indicates whether the parking brake is engaged. True = engaged, False = not engaged.
 
 ParkingBrake.IsAutoApplyEnabled:
   datatype: boolean
   type: actuator
   description: >-
-    Indicates whether the parking brake is automatically engaged when the vehicle engine is turned off. True = enabled;
+    Indicates whether the parking brake is automatically engaged when the vehicle engine is turned off. True = enabled,
     False = disabled.
 #
 # Steering Wheel
@@ -235,7 +233,7 @@ Brake.IsBrakePedalPressed:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the driver-operated brake foot pedal is being pressed. True = pressed; False = not pressed.
+    Indicates whether the driver-operated brake foot pedal is being pressed. True = pressed, False = not pressed.
   comment: >-
     The brake foot pedal controls the vehicle's service brake (total vehicle braking application, not park brakes). It
     is necessary for safe drivetrain behavior that the switch activates before the physical braking components are

@@ -194,18 +194,18 @@ FuelRate:
 IsEngineStopStartEnabled:
   datatype: boolean
   type: sensor
-  description: Indicates whether the eco start stop function is currently enabled. True = enabled; False = disabled.
+  description: Indicates whether the eco start stop function is currently enabled. True = enabled, False = disabled.
 
 IsFuelLevelLow:
   datatype: boolean
   type: sensor
-  description: Indicates whether the fuel level is low (e.g. <50 km range). True = low; False = not low.
+  description: Indicates whether the fuel level is low (e.g. <50 km range). True = low, False = not low.
 
 IsFuelLevelEmpty:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the fuel gauge on the instrument cluster displays empty (0). True = displays empty; False = does
+    Indicates whether the fuel gauge on the instrument cluster displays empty (0). True = displays empty, False = does
     not display empty.
   comment:
     When this signal is true, the fuel gauge displays empty (0), but the vehicle typically still has reserve fuel
@@ -215,7 +215,7 @@ IsFuelLevelEmpty:
 IsWaterInFuel:
   datatype: boolean
   type: sensor
-  description: Indicates whether water is present in the fuel. True = present; False = not present.
+  description: Indicates whether water is present in the fuel. True = present, False = not present.
 
 RefuelPortPosition:
   datatype: string[]
@@ -241,7 +241,7 @@ RefuelPortPosition:
 IsFuelPortFlapOpen:
   datatype: boolean
   type: actuator
-  description: Status of the fuel port flap(s). True = at least one is open; False = all are closed.
+  description: Status of the fuel port flap(s). True = at least one is open, False = all are closed.
 
 InstantantFuelEconomy:
   deprecation: v6.1 - spelling correction fixed, replaced with InstantFuelEconomy

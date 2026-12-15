@@ -36,7 +36,7 @@ Azimuth:
   description: >-
     Azimuth of the occupant's gaze measured from the mid eye position (right-hand rule) on the vehicle sprung mass
     Z-axis as defined by ISO 23150:2023. 0 = occupant looking forward. Positive values = occupant looking at something
-    on the left side of the occupant; negative values = on the right side of the occupant.
+    on the left side of the occupant, negative values = on the right side of the occupant.
 
 Elevation:
   datatype: float
@@ -47,5 +47,5 @@ Elevation:
   description: >-
     Elevation of the occupant's gaze, measured as angle between the vehicle sprung mass XY-plane as defined by ISO
     23150:2023 at the occupant's mid eye position and the observed object. 0 = occupant looking at something at the same
-    height as the mid eye position. Positive values = looking above the mid eye position; negative values = looking
+    height as the mid eye position. Positive values = looking above the mid eye position, negative values = looking
     below it.

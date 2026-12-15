@@ -37,5 +37,5 @@ CurrentCurrent:
   unit: A
   description: >-
     Electric current flowing into or out of the low voltage battery. Positive = flowing into the battery, e.g. during
-    charging or driving; negative = flowing out of the battery, e.g. when using the battery to start a combustion
+    charging or driving, negative = flowing out of the battery, e.g. when using the battery to start a combustion
     engine.

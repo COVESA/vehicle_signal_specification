@@ -17,7 +17,7 @@ Tilt:
   max: 100
   type: actuator
   description: >-
-    Mirror tilt as a percent. 0 = Center position; 100 = Fully upward position; -100 = Fully downward position.
+    Mirror tilt as a percent. 0 = Center position, 100 = Fully upward position, -100 = Fully downward position.
 
 Pan:
   deprecation: v6.0 Replaced with Yaw - Note that direction changes!
@@ -26,7 +26,7 @@ Pan:
   unit: percent
   min: -100
   max: 100
-  description: Mirror pan as a percent. 0 = Center position; 100 = Fully left position; -100 = Fully right position.
+  description: Mirror pan as a percent. 0 = Center position, 100 = Fully left position, -100 = Fully right position.
 
 Yaw:
   datatype: int8
@@ -36,8 +36,8 @@ Yaw:
   max: 100
   description: >-
     Relative mirror yaw angle, measured from the vehicle sprung mass X-axis as defined by ISO 23150:2023 to the mirror
-    X-axis, around the vehicle Z-axis (right-hand rule). 0 = Mirror in default position; 100 = Maximum yaw, mirror
-    rotated clockwise as much as possible around Z-axis; -100 = Minimum yaw, mirror rotated counter-clockwise as much as
+    X-axis, around the vehicle Z-axis (right-hand rule). 0 = Mirror in default position, 100 = Maximum yaw, mirror
+    rotated clockwise as much as possible around Z-axis, -100 = Minimum yaw, mirror rotated counter-clockwise as much as
     possible around Z-axis.
   comment: >-
     The exact default position (yaw relative to vehicle X-axis) is vehicle dependent. A positive yaw indicates that the

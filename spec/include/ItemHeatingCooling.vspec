@@ -13,5 +13,5 @@ HeatingCooling:
   max: 100
   unit: percent
   description: >-
-    Requested heating or cooling level of the item. -100 = maximum cooling; 0 = heating/cooling deactivated; 100 =
+    Requested heating or cooling level of the item. -100 = maximum cooling, 0 = heating/cooling deactivated, 100 =
     maximum heating.

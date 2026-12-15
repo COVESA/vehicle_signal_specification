@@ -43,7 +43,7 @@ Drivers.TimeRelatedState:
 Drivers.IsCardPresent:
   datatype: boolean
   type: sensor
-  description: Indicates whether a driver card is present. True = present; False = not present.
+  description: Indicates whether a driver card is present. True = present, False = not present.
 
 Drivers.Identification:
   datatype: string
@@ -54,7 +54,7 @@ IsOverspeed:
   datatype: boolean
   type: sensor
   description: >-
-    Indicates whether the vehicle is exceeding the legal speed limit set in the tachograph. True = exceeding; False =
+    Indicates whether the vehicle is exceeding the legal speed limit set in the tachograph. True = exceeding, False =
     not exceeding.
 
 VehicleSpeed:
@@ -74,7 +74,7 @@ DirectionIndicator:
 IsPerformanceAnalysisActive:
   datatype: boolean
   type: sensor
-  description: Indicates whether tachograph performance analysis is active. True = active; False = not active.
+  description: Indicates whether tachograph performance analysis is active. True = active, False = not active.
   comment: >-
     Analysis may include electronic or mechanical analysis, instrument analysis, speed sensor analysis, mass storage
     analysis, and printer analysis.
@@ -82,13 +82,13 @@ IsPerformanceAnalysisActive:
 IsHandlingInformationPresent:
   datatype: boolean
   type: sensor
-  description: Indicates whether handling information is present. True = present; False = not present.
+  description: Indicates whether handling information is present. True = present, False = not present.
   comment: Information could include 'no printer paper', 'no driver card', etc.
 
 IsSystemEventOccurred:
   datatype: boolean
   type: sensor
-  description: Indicates whether a tachograph event has occurred. True = occurred; False = not occurred.
+  description: Indicates whether a tachograph event has occurred. True = occurred, False = not occurred.
   comment: >-
     Events may include power supply interruption, interruption of the speed sensor, incorrect data on the driver card,
     driving without a driver card, illegal removal of a driver card, insertion of a driver card during driving, and time

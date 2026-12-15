@@ -48,12 +48,12 @@ Mode:
   datatype: string
   type: actuator
   allowed: ["STOP_HOLD", "WIPE", "PLANT_MODE", "EMERGENCY_STOP"]
-  description: >-
-    Requested mode of wiper system. STOP_HOLD = wipers move to the position given by TargetPosition and then hold the
-    position; WIPE = wipers move to the position given by TargetPosition and then hold the position if no new
-    TargetPosition is requested; PLANT_MODE = wiping is disabled; EMERGENCY_STOP = wiping is immediately stopped without
-    holding the position.
-  comment: Exact behavior is vehicle specific.
+  description: Requested mode of the wiper system.
+  comment: >-
+    STOP_HOLD = wipers move to the position given by TargetPosition and then hold the position, WIPE = wipers move to
+    the position given by TargetPosition and then hold the position if no new TargetPosition is requested, PLANT_MODE =
+    wiping is disabled, EMERGENCY_STOP = wiping is immediately stopped without holding the position. Exact behavior of
+    PLANT_MODE is vehicle specific.
 
 Frequency:
   datatype: uint8
@@ -61,7 +61,7 @@ Frequency:
   type: actuator
   description: >-
     Wiping frequency/speed, measured in cycles per minute. The signal concerns the actual speed of the wiper blades when
-    moving. Intervals/pauses are excluded; the value corresponds to the number of cycles that would be completed in 1
+    moving. Intervals/pauses are excluded, the value corresponds to the number of cycles that would be completed in 1
     minute if wiping permanently over default range.
   comment: Examples - 0 = Wipers stopped, 80 = Wipers doing 80 cycles per minute (in WIPE mode).
 

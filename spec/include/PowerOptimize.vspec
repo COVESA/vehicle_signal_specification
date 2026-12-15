@@ -105,7 +105,7 @@ PowerOptimizeLevel:
   max: 10
   description: >-
     Power optimization level of the branch/subsystem. A higher number indicates more aggressive power optimization. 0 =
-    all functionality enabled, no power optimization; 10 = most aggressive power optimization, only essential
+    all functionality enabled, no power optimization, 10 = most aggressive power optimization, only essential
     functionality enabled.
 
 IsAutoPowerOptimize:
@@ -113,5 +113,5 @@ IsAutoPowerOptimize:
   type: actuator
   description: >-
     Indicates whether automatic power optimization is enabled, in which the system dynamically adjusts the power
-    optimization level based on runtime conditions or features managed by the OEM. True = automatic; False = manual
+    optimization level based on runtime conditions or features managed by the OEM. True = automatic, False = manual
     control of the power optimization level is allowed.

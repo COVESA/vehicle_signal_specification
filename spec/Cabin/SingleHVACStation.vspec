@@ -16,7 +16,7 @@ FanSpeed:
   min: 0
   max: 100
   unit: percent
-  description: Fan speed of the HVAC station. 0 = off; 100 = maximum.
+  description: Fan speed of the HVAC station. 0 = off, 100 = maximum.
 
 Temperature:
   datatype: float
