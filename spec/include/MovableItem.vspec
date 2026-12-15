@@ -22,7 +22,7 @@
 IsOpen:
   datatype: boolean
   type: actuator
-  description: Is item open or closed? True = Fully or partially open. False = Fully closed.
+  description: Indicates whether the item is open. True = fully or partially open, False = fully closed.
 
 Position:
   datatype: uint8
@@ -30,7 +30,7 @@ Position:
   min: 0
   max: 100
   unit: percent
-  description: Item position. 0 = Start position 100 = End position.
+  description: Position of the item. 0 = start position, 100 = end position.
   comment: Relationship between Open/Close and Start/End position is item dependent.
 
 Switch:
@@ -38,3 +38,8 @@ Switch:
   type: actuator
   allowed: ["INACTIVE", "CLOSE", "OPEN", "ONE_SHOT_CLOSE", "ONE_SHOT_OPEN"]
   description: Switch controlling sliding action such as window, sunroof, or blind.
+  comment: >-
+    INACTIVE = switch is released, no action unless a one-shot opening or closing action is in progress. CLOSE = start
+    closing the item and stop as soon as Switch changes to another state, OPEN = start opening the item and stop as soon
+    as Switch changes to another state. ONE_SHOT_CLOSE = start closing the item and continue even if Switch changes to
+    INACTIVE, ONE_SHOT_OPEN = start opening the item and continue even if Switch changes to INACTIVE.

@@ -18,4 +18,9 @@ Status:
     "COND_RED": 1
     "COND_YELLOW": 2
     "COND_INFO": 3
-  description: Status of the telltale. The interpretation of the status is manufacturer dependant.
+  description: Status of the telltale. The interpretation of the status is manufacturer dependent.
+  comment: >-
+    Telltales are used to inform the driver of vehicle status. COND_RED is typically used for error situations,
+    COND_YELLOW to give other important information to the driver and COND_INFO for less important information. The COND
+    prefix stands for conditional, a telltale may be off if the current configuration disables the telltale or if the
+    driver has dismissed the telltale.
